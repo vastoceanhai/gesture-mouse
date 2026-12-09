@@ -1,0 +1,24 @@
+{
+  "frames": 351,
+  "labels": {
+    "peace": 76,
+    "palm": 58,
+    "none": 87,
+    "fist": 63,
+    "like": 67
+  },
+  "events": {
+    "move": 49,
+    "scroll": 9,
+    "click": 4
+  },
+  "wheel_net_ticks": -9,
+  "median_inference_ms": 13.428000005660579,
+  "p95_inference_ms": 15.81827499830979,
+  "device": "cuda",
+  "confidence": 0.32,
+  "input": "video",
+  "profile": "baseline",
+  "practice_targets_hit": 1,
+  "recordings": []
+}

@@ -1,0 +1,209 @@
+{
+  "sessions": 12,
+  "reference_fps": 30,
+  "confidence": 0.32,
+  "warmup_frames_excluded": 10,
+  "frames": 1404,
+  "class_top1": {
+    "background": {
+      "hit": 80,
+      "frames": 120
+    },
+    "palm": {
+      "hit": 219,
+      "frames": 240
+    },
+    "like": {
+      "hit": 312,
+      "frames": 432
+    },
+    "occlusion": {
+      "hit": 108,
+      "frames": 108
+    },
+    "peace": {
+      "hit": 254,
+      "frames": 264
+    },
+    "fist": {
+      "hit": 240,
+      "frames": 240
+    }
+  },
+  "inference_median_ms": 5.283600010443479,
+  "inference_p95_ms": 6.756479991599917,
+  "synthetic": {
+    "frame": {
+      "windows": 36,
+      "matched": 36,
+      "missed": 0,
+      "duplicates": 396,
+      "outside": 36,
+      "median_first_click_ms": 0.0,
+      "p95_first_click_ms": 0.0,
+      "events": {
+        "click": 468,
+        "move": 1080
+      },
+      "cursor_rms": 0.02534296339566693
+    },
+    "edge": {
+      "windows": 36,
+      "matched": 36,
+      "missed": 0,
+      "duplicates": 12,
+      "outside": 24,
+      "median_first_click_ms": 0.0,
+      "p95_first_click_ms": 0.0,
+      "events": {
+        "click": 72,
+        "move": 1080
+      },
+      "cursor_rms": 0.02534296339566693
+    },
+    "stable": {
+      "windows": 36,
+      "matched": 24,
+      "missed": 12,
+      "duplicates": 0,
+      "outside": 0,
+      "median_first_click_ms": 66.66666666666667,
+      "p95_first_click_ms": 66.66666666666667,
+      "events": {
+        "click": 24,
+        "move": 1056
+      },
+      "cursor_rms": 0.011818853716543551
+    }
+  },
+  "public_replay": {
+    "frame": {
+      "windows": 24,
+      "matched": 18,
+      "missed": 6,
+      "duplicates": 294,
+      "outside": 10,
+      "median_first_click_ms": 0.0,
+      "p95_first_click_ms": 9.999999999999906,
+      "events": {
+        "move": 229,
+        "scroll": 45,
+        "click": 322
+      }
+    },
+    "edge": {
+      "windows": 24,
+      "matched": 18,
+      "missed": 6,
+      "duplicates": 13,
+      "outside": 1,
+      "median_first_click_ms": 0.0,
+      "p95_first_click_ms": 9.999999999999906,
+      "events": {
+        "move": 229,
+        "scroll": 45,
+        "click": 32
+      }
+    },
+    "stable": {
+      "windows": 24,
+      "matched": 18,
+      "missed": 6,
+      "duplicates": 0,
+      "outside": 1,
+      "median_first_click_ms": 66.66666666666667,
+      "p95_first_click_ms": 76.66666666666657,
+      "events": {
+        "move": 193,
+        "scroll": 34,
+        "click": 19
+      }
+    }
+  },
+  "test_image_indices": [
+    {
+      "palm": 5946,
+      "like": 6158,
+      "peace": 6390,
+      "fist": 6540,
+      "background": 6682
+    },
+    {
+      "palm": 6046,
+      "like": 6074,
+      "peace": 6341,
+      "fist": 6498,
+      "background": 6836
+    },
+    {
+      "palm": 5853,
+      "like": 6200,
+      "peace": 6381,
+      "fist": 6623,
+      "background": 6874
+    },
+    {
+      "palm": 5904,
+      "like": 6081,
+      "peace": 6370,
+      "fist": 6491,
+      "background": 6660
+    },
+    {
+      "palm": 5928,
+      "like": 6197,
+      "peace": 6384,
+      "fist": 6608,
+      "background": 6788
+    },
+    {
+      "palm": 6012,
+      "like": 6225,
+      "peace": 6276,
+      "fist": 6567,
+      "background": 6694
+    },
+    {
+      "palm": 5971,
+      "like": 6236,
+      "peace": 6412,
+      "fist": 6468,
+      "background": 6669
+    },
+    {
+      "palm": 5860,
+      "like": 6100,
+      "peace": 6423,
+      "fist": 6553,
+      "background": 6859
+    },
+    {
+      "palm": 6043,
+      "like": 6181,
+      "peace": 6275,
+      "fist": 6594,
+      "background": 6798
+    },
+    {
+      "palm": 5915,
+      "like": 6209,
+      "peace": 6403,
+      "fist": 6467,
+      "background": 6706
+    },
+    {
+      "palm": 5858,
+      "like": 6130,
+      "peace": 6399,
+      "fist": 6581,
+      "background": 6847
+    },
+    {
+      "palm": 5994,
+      "like": 6096,
+      "peace": 6356,
+      "fist": 6612,
+      "background": 6758
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "split": "test",
+  "device": "cuda",
+  "config_sha256": "936851e434524872a408a3888c496e953b86350a6f755d344c47ffb3117c8a29",
+  "background": {
+    "face": {
+      "samples": 48,
+      "before": {
+        "no_command": 37,
+        "click_events": 1,
+        "fist": 10,
+        "like": 1
+      },
+      "after": {
+        "no_command": 48,
+        "click_events": 0
+      }
+    },
+    "scene": {
+      "samples": 48,
+      "before": {
+        "no_command": 45,
+        "click_events": 1,
+        "like": 1,
+        "fist": 1,
+        "palm": 1
+      },
+      "after": {
+        "no_command": 47,
+        "click_events": 0,
+        "fist": 1
+      }
+    }
+  },
+  "gestures": {
+    "images": 720,
+    "support": {
+      "palm": 96,
+      "like": 96,
+      "ok": 96,
+      "rock": 96,
+      "fist": 96,
+      "peace": 96,
+      "none": 144
+    },
+    "before_correct": {
+      "palm": 90,
+      "like": 84,
+      "ok": 87,
+      "rock": 90,
+      "fist": 83,
+      "peace": 91,
+      "none": 138
+    },
+    "after_correct": {
+      "palm": 90,
+      "like": 84,
+      "ok": 87,
+      "rock": 90,
+      "fist": 82,
+      "peace": 91,
+      "none": 140
+    },
+    "lost": {
+      "fist": 1
+    },
+    "gained": {
+      "none": 2
+    }
+  },
+  "face_overlap": {
+    "samples": 8,
+    "before_correct": 7,
+    "after_correct": 6
+  }
+}

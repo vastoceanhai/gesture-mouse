@@ -1,0 +1,40 @@
+{
+  "date_local": "2026-12-02",
+  "profile": "extended",
+  "pointer_gain": 1.7,
+  "native_clicks": {
+    "profile": "extended",
+    "source": "public validation gesture images",
+    "gain": 1.7,
+    "controller_events": [
+      "click",
+      "right_click",
+      "double_click"
+    ],
+    "hold_once_and_pause_resume": true,
+    "native_events": {
+      "left_down": 2,
+      "left_up": 3,
+      "right_down": 1,
+      "right_up": 1,
+      "double_left": 1
+    }
+  },
+  "camera": {
+    "frames": 30,
+    "device": "cuda",
+    "detected_labels": {
+      "none": 30
+    },
+    "events": {},
+    "saved_video": false
+  },
+  "controller_logic": {
+    "distinct_click_stabilization_frames": 6,
+    "same_click_stays_locked": true,
+    "palm_rearms": true,
+    "pause_and_resume_checked": true,
+    "normalized_x_after_same_move_legacy": 0.79014,
+    "normalized_x_after_same_move_extended": 0.99687
+  }
+}

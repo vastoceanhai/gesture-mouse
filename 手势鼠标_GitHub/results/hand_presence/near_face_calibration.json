@@ -1,0 +1,44 @@
+{
+  "split": "val",
+  "near_face_frames": 22,
+  "backgrounds": 96,
+  "before": 0.805,
+  "rows": [
+    {
+      "threshold": 0.45,
+      "near_face_retained": 22,
+      "negative_commands": 1,
+      "negative_click_predictions": 0
+    },
+    {
+      "threshold": 0.55,
+      "near_face_retained": 22,
+      "negative_commands": 1,
+      "negative_click_predictions": 0
+    },
+    {
+      "threshold": 0.65,
+      "near_face_retained": 22,
+      "negative_commands": 1,
+      "negative_click_predictions": 0
+    },
+    {
+      "threshold": 0.725,
+      "near_face_retained": 22,
+      "negative_commands": 1,
+      "negative_click_predictions": 0
+    },
+    {
+      "threshold": 0.805,
+      "near_face_retained": 22,
+      "negative_commands": 1,
+      "negative_click_predictions": 0
+    }
+  ],
+  "selected": {
+    "threshold": 0.45,
+    "near_face_retained": 22,
+    "negative_commands": 1,
+    "negative_click_predictions": 0
+  }
+}

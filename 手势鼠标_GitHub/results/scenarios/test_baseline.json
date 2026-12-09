@@ -1,0 +1,204 @@
+{
+  "protocol": "held-out HaGRID photographs with scripted motion; not a webcam benchmark",
+  "split": "test",
+  "nominal_fps": 30,
+  "seed": 3926,
+  "example_indices": [
+    {
+      "palm": 6008,
+      "like": 6050,
+      "peace": 6342,
+      "fist": 6473,
+      "negative_first": 6731,
+      "negative_second": 6763
+    },
+    {
+      "palm": 5952,
+      "like": 6116,
+      "peace": 6312,
+      "fist": 6544,
+      "negative_first": 6849,
+      "negative_second": 6788
+    },
+    {
+      "palm": 5985,
+      "like": 6079,
+      "peace": 6301,
+      "fist": 6470,
+      "negative_first": 6794,
+      "negative_second": 6688
+    },
+    {
+      "palm": 5938,
+      "like": 6213,
+      "peace": 6266,
+      "fist": 6575,
+      "negative_first": 6701,
+      "negative_second": 6689
+    },
+    {
+      "palm": 6013,
+      "like": 6217,
+      "peace": 6259,
+      "fist": 6640,
+      "negative_first": 6682,
+      "negative_second": 6713
+    },
+    {
+      "palm": 5852,
+      "like": 6233,
+      "peace": 6440,
+      "fist": 6546,
+      "negative_first": 6881,
+      "negative_second": 6656
+    }
+  ],
+  "episodes_per_condition": 6,
+  "by_condition": {
+    "original_light": {
+      "frames": 1068,
+      "correct_frame_labels": 740,
+      "click_windows": 12,
+      "clicked_windows": 8,
+      "duplicate_clicks": 0,
+      "unintended_clicks": 0,
+      "idle_windows": 30,
+      "idle_event_windows": 2,
+      "idle_actions": 16,
+      "pause_windows": 6,
+      "pause_event_windows": 0,
+      "scroll_windows": 12,
+      "correct_scroll_windows": 8,
+      "opposite_scroll_ticks": 0,
+      "move_windows": 6,
+      "moved_right_windows": 4,
+      "labels": {
+        "none": 314,
+        "palm": 200,
+        "like": 152,
+        "peace": 320,
+        "fist": 82
+      },
+      "event_totals": {
+        "move": 152,
+        "click": 8,
+        "scroll": 32
+      },
+      "frame_accuracy": 0.6928838951310862,
+      "click_median_latency_ms": 66.66666666666667,
+      "movement_median_dx": 0.28832573690711016,
+      "inference_median_ms": 14.641850000771228,
+      "inference_p95_ms": 18.323120004788507
+    },
+    "low_light": {
+      "frames": 1068,
+      "correct_frame_labels": 671,
+      "click_windows": 12,
+      "clicked_windows": 6,
+      "duplicate_clicks": 0,
+      "unintended_clicks": 0,
+      "idle_windows": 30,
+      "idle_event_windows": 4,
+      "idle_actions": 44,
+      "pause_windows": 6,
+      "pause_event_windows": 0,
+      "scroll_windows": 12,
+      "correct_scroll_windows": 8,
+      "opposite_scroll_ticks": 0,
+      "move_windows": 6,
+      "moved_right_windows": 4,
+      "labels": {
+        "none": 353,
+        "palm": 215,
+        "like": 99,
+        "peace": 287,
+        "fist": 114
+      },
+      "event_totals": {
+        "move": 175,
+        "click": 6,
+        "scroll": 27
+      },
+      "frame_accuracy": 0.6282771535580525,
+      "click_median_latency_ms": 66.66666666666667,
+      "movement_median_dx": 0.2796223956493062,
+      "inference_median_ms": 14.278149996243883,
+      "inference_p95_ms": 18.67040000288398
+    },
+    "blur_jitter": {
+      "frames": 1068,
+      "correct_frame_labels": 695,
+      "click_windows": 12,
+      "clicked_windows": 8,
+      "duplicate_clicks": 0,
+      "unintended_clicks": 0,
+      "idle_windows": 30,
+      "idle_event_windows": 4,
+      "idle_actions": 44,
+      "pause_windows": 6,
+      "pause_event_windows": 0,
+      "scroll_windows": 12,
+      "correct_scroll_windows": 7,
+      "opposite_scroll_ticks": 0,
+      "move_windows": 6,
+      "moved_right_windows": 5,
+      "labels": {
+        "none": 343,
+        "palm": 232,
+        "like": 128,
+        "peace": 286,
+        "fist": 79
+      },
+      "event_totals": {
+        "move": 196,
+        "click": 8,
+        "scroll": 23
+      },
+      "frame_accuracy": 0.650749063670412,
+      "click_median_latency_ms": 66.66666666666667,
+      "movement_median_dx": 0.29080021221680835,
+      "inference_median_ms": 14.185100000759121,
+      "inference_p95_ms": 17.501809998066165
+    }
+  },
+  "overall": {
+    "frames": 3204,
+    "correct_frame_labels": 2106,
+    "click_windows": 36,
+    "clicked_windows": 22,
+    "duplicate_clicks": 0,
+    "unintended_clicks": 0,
+    "idle_windows": 90,
+    "idle_event_windows": 10,
+    "idle_actions": 104,
+    "pause_windows": 18,
+    "pause_event_windows": 0,
+    "scroll_windows": 36,
+    "correct_scroll_windows": 23,
+    "opposite_scroll_ticks": 0,
+    "move_windows": 18,
+    "moved_right_windows": 13,
+    "labels": {
+      "none": 1010,
+      "palm": 647,
+      "like": 379,
+      "peace": 893,
+      "fist": 275
+    },
+    "event_totals": {
+      "move": 523,
+      "click": 22,
+      "scroll": 82
+    },
+    "frame_accuracy": 0.6573033707865169,
+    "click_median_latency_ms": 66.66666666666667,
+    "movement_median_dx": 0.28929720109885215,
+    "inference_median_ms": 14.363300004333723,
+    "inference_p95_ms": 18.09075500787003
+  },
+  "model": "baseline",
+  "device": "cuda",
+  "weights": "results\\main\\best.pt",
+  "weights_sha256": "04d6f4fd9c8ff4498f30bbd6abd675c17a1a5e4de6a3d32e8e567a40e09b0479",
+  "config_sha256": null
+}

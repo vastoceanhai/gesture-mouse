@@ -1,0 +1,296 @@
+{
+  "split": "test",
+  "images": 1040,
+  "rule": {
+    "proposal_floor": 0.1,
+    "crop_floor": 0.42,
+    "crop_margin": 0.0,
+    "class_agreement": 0.0,
+    "confidence": 0.34,
+    "click_offset": 0.0,
+    "max_proposals": 3
+  },
+  "baseline": {
+    "recognition": {
+      "confidence": 0.32,
+      "top_command_accuracy": 0.75,
+      "click_recall": 0.85,
+      "click_false_frames": 21,
+      "non_target_frames_with_command": 138,
+      "confusion": {
+        "palm": {
+          "palm": 176,
+          "background": 11,
+          "fist": 2,
+          "peace": 8,
+          "like": 3
+        },
+        "like": {
+          "like": 170,
+          "background": 24,
+          "fist": 4,
+          "palm": 1,
+          "peace": 1
+        },
+        "peace": {
+          "peace": 161,
+          "background": 27,
+          "like": 2,
+          "palm": 7,
+          "fist": 3
+        },
+        "fist": {
+          "fist": 171,
+          "peace": 5,
+          "background": 19,
+          "like": 3,
+          "palm": 2
+        },
+        "background": {
+          "peace": 82,
+          "palm": 30,
+          "background": 102,
+          "fist": 13,
+          "like": 13
+        }
+      },
+      "negative_source": {
+        "rock": {
+          "images": 14,
+          "peace": 10,
+          "fist": 1,
+          "palm": 1
+        },
+        "stop_inverted": {
+          "images": 31,
+          "peace": 5,
+          "palm": 3,
+          "like": 1
+        },
+        "three2": {
+          "images": 15,
+          "palm": 3,
+          "peace": 6,
+          "fist": 1,
+          "like": 1
+        },
+        "one": {
+          "images": 12,
+          "peace": 9,
+          "fist": 1
+        },
+        "mute": {
+          "images": 21,
+          "like": 1,
+          "peace": 1
+        },
+        "two_up_inverted": {
+          "images": 11,
+          "fist": 2,
+          "peace": 4
+        },
+        "dislike": {
+          "images": 21,
+          "like": 3,
+          "fist": 1
+        },
+        "stop": {
+          "images": 13,
+          "palm": 6,
+          "fist": 1,
+          "peace": 2
+        },
+        "three": {
+          "images": 19,
+          "peace": 10,
+          "fist": 2,
+          "palm": 2
+        },
+        "four": {
+          "images": 17,
+          "peace": 3,
+          "fist": 1,
+          "palm": 10
+        },
+        "call": {
+          "images": 13,
+          "like": 5,
+          "palm": 1
+        },
+        "two_up": {
+          "images": 20,
+          "peace": 14,
+          "like": 1,
+          "fist": 1
+        },
+        "peace_inverted": {
+          "images": 14,
+          "peace": 10,
+          "fist": 1
+        },
+        "ok": {
+          "images": 19,
+          "peace": 8,
+          "palm": 4,
+          "fist": 1,
+          "like": 1
+        }
+      }
+    },
+    "detection": {
+      "map50": 0.7707815922914575,
+      "map": 0.424580288986117,
+      "classes": {
+        "palm": {
+          "ap50": 0.8686208851700346,
+          "map": 0.5237488560566038,
+          "gt": 200,
+          "precision": 0.7892376681614349,
+          "recall": 0.88
+        },
+        "like": {
+          "ap50": 0.7146508226486076,
+          "map": 0.3299331138133911,
+          "gt": 200,
+          "precision": 0.7254901960784313,
+          "recall": 0.74
+        },
+        "peace": {
+          "ap50": 0.6995348306339215,
+          "map": 0.40526771077188456,
+          "gt": 200,
+          "precision": 0.6022727272727273,
+          "recall": 0.795
+        },
+        "fist": {
+          "ap50": 0.8003198307132661,
+          "map": 0.4393714753025887,
+          "gt": 200,
+          "precision": 0.803030303030303,
+          "recall": 0.795
+        }
+      }
+    }
+  },
+  "enhanced": {
+    "recognition": {
+      "confidence": 0.34,
+      "top_command_accuracy": 0.9163461538461538,
+      "click_recall": 0.86,
+      "click_false_frames": 6,
+      "non_target_frames_with_command": 8,
+      "confusion": {
+        "palm": {
+          "palm": 190,
+          "background": 9,
+          "like": 1
+        },
+        "like": {
+          "like": 172,
+          "background": 28
+        },
+        "peace": {
+          "peace": 181,
+          "background": 18,
+          "like": 1
+        },
+        "fist": {
+          "fist": 178,
+          "background": 21,
+          "like": 1
+        },
+        "background": {
+          "background": 232,
+          "peace": 2,
+          "fist": 3,
+          "like": 3
+        }
+      },
+      "negative_source": {
+        "rock": {
+          "images": 14
+        },
+        "stop_inverted": {
+          "images": 31
+        },
+        "three2": {
+          "images": 15,
+          "peace": 1
+        },
+        "one": {
+          "images": 12,
+          "fist": 2
+        },
+        "mute": {
+          "images": 21
+        },
+        "two_up_inverted": {
+          "images": 11
+        },
+        "dislike": {
+          "images": 21,
+          "like": 1
+        },
+        "stop": {
+          "images": 13
+        },
+        "three": {
+          "images": 19,
+          "peace": 1,
+          "fist": 1
+        },
+        "four": {
+          "images": 17,
+          "like": 1
+        },
+        "call": {
+          "images": 13
+        },
+        "two_up": {
+          "images": 20
+        },
+        "peace_inverted": {
+          "images": 14
+        },
+        "ok": {
+          "images": 19,
+          "like": 1
+        }
+      }
+    },
+    "detection": {
+      "map50": 0.8366685668452627,
+      "map": 0.45870725842954185,
+      "classes": {
+        "palm": {
+          "ap50": 0.9397626752499082,
+          "map": 0.5554144345041223,
+          "gt": 200,
+          "precision": 0.9690721649484536,
+          "recall": 0.94
+        },
+        "like": {
+          "ap50": 0.7210918181311419,
+          "map": 0.3374178215244498,
+          "gt": 200,
+          "precision": 0.7938144329896907,
+          "recall": 0.77
+        },
+        "peace": {
+          "ap50": 0.8759300926923598,
+          "map": 0.49270323174331365,
+          "gt": 200,
+          "precision": 0.9565217391304348,
+          "recall": 0.88
+        },
+        "fist": {
+          "ap50": 0.8098896813076409,
+          "map": 0.44929354594628157,
+          "gt": 200,
+          "precision": 0.8776595744680851,
+          "recall": 0.825
+        }
+      }
+    }
+  }
+}

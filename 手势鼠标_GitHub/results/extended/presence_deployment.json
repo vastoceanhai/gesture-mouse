@@ -1,0 +1,30 @@
+{
+  "locator_weights": "../hand_locator/best.pt",
+  "locator_sha256": "b0fe8f40062c2c0fd9b2644394db4bc862db1b9ef2758c6d32932c253ec40e43",
+  "classifier_weights": "../crop_classifier/best.pt",
+  "classifier_sha256": "3d4764424a7ef41dfa8f6efdf1e576d0633d9f3ae83b021abb2651cd45a32244",
+  "rule": {
+    "proposal_floor": 0.12,
+    "crop_floor": 0.55,
+    "confidence": 0.36,
+    "click_offset": 0.12,
+    "click_margin": 0.0,
+    "max_proposals": 3
+  },
+  "controller": {
+    "confirm": 3,
+    "release": 3,
+    "missing_release": 7,
+    "sensitivity": 1.7
+  },
+  "selection": {
+    "split": "val",
+    "grid_size": 648,
+    "click_recall_floor": 0.78,
+    "met_click_recall_floor": true
+  },
+  "presence_weights": "../hand_presence/best.pt",
+  "presence_threshold": 0.45,
+  "presence_sha256": "b7982101fd552df176501da76be308107b1955ca6dd8167383ee8f3d051e29b8",
+  "presence_validation": "../hand_presence/near_face_calibration.json"
+}

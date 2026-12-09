@@ -1,0 +1,53 @@
+{
+  "source": "https://huggingface.co/datasets/cj-mills/hagrid-sample-30k-384p/resolve/40b00da/hagrid-sample-30k-384p.zip",
+  "size": 256,
+  "seed": 25,
+  "images": {
+    "train": {
+      "palm": 1050,
+      "like": 1050,
+      "peace": 1050,
+      "fist": 1050,
+      "background": 750
+    },
+    "val": {
+      "palm": 180,
+      "like": 180,
+      "peace": 180,
+      "fist": 180,
+      "background": 180
+    },
+    "test": {
+      "palm": 200,
+      "like": 200,
+      "peace": 200,
+      "fist": 200,
+      "background": 240
+    }
+  },
+  "subjects": {
+    "train": 2288,
+    "val": 423,
+    "test": 471
+  },
+  "boxes": {
+    "train": {
+      "palm": 1050,
+      "like": 1050,
+      "peace": 1050,
+      "fist": 1050
+    },
+    "val": {
+      "palm": 180,
+      "like": 180,
+      "peace": 180,
+      "fist": 180
+    },
+    "test": {
+      "palm": 200,
+      "like": 200,
+      "peace": 200,
+      "fist": 200
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "cohort": "confirmation",
+  "examples": 674,
+  "results": {
+    "fixed_retry": {
+      "unaltered:palm": {
+        "count": 40,
+        "baseline_correct": 40,
+        "retry_correct": 40
+      },
+      "visible:palm": {
+        "count": 40,
+        "baseline_correct": 39,
+        "retry_correct": 39,
+        "retried": 1
+      },
+      "clipped:palm": {
+        "count": 40,
+        "baseline_correct": 25,
+        "retry_correct": 28,
+        "retried": 15,
+        "recovered": 3,
+        "iou_ge_50": 3
+      },
+      "unaltered:like": {
+        "count": 36,
+        "baseline_correct": 33,
+        "retry_correct": 33,
+        "retried": 1
+      },
+      "visible:like": {
+        "count": 36,
+        "baseline_correct": 34,
+        "retry_correct": 34,
+        "retried": 1
+      },
+      "clipped:like": {
+        "count": 36,
+        "baseline_correct": 24,
+        "retry_correct": 26,
+        "retried": 10,
+        "recovered": 2,
+        "iou_ge_50": 2
+      },
+      "visible:fist": {
+        "count": 25,
+        "baseline_correct": 21,
+        "retry_correct": 21,
+        "retried": 2
+      },
+      "clipped:fist": {
+        "count": 25,
+        "baseline_correct": 14,
+        "retry_correct": 14,
+        "retried": 10
+      },
+      "visible:peace": {
+        "count": 26,
+        "baseline_correct": 23,
+        "retry_correct": 23,
+        "retried": 3
+      },
+      "clipped:peace": {
+        "count": 26,
+        "baseline_correct": 19,
+        "retry_correct": 19,
+        "retried": 7
+      },
+      "visible:ok": {
+        "count": 26,
+        "baseline_correct": 26,
+        "retry_correct": 26
+      },
+      "clipped:ok": {
+        "count": 26,
+        "baseline_correct": 13,
+        "retry_correct": 13,
+        "retried": 12,
+        "wrong_recoveries": 1,
+        "wrong_clicks": 0
+      },
+      "visible:rock": {
+        "count": 26,
+        "baseline_correct": 26,
+        "retry_correct": 26
+      },
+      "clipped:rock": {
+        "count": 26,
+        "baseline_correct": 21,
+        "retry_correct": 21,
+        "retried": 5
+      },
+      "non_command:none": {
+        "count": 120,
+        "baseline_correct": 115,
+        "retry_correct": 115,
+        "retried": 111
+      },
+      "scene:none": {
+        "count": 60,
+        "baseline_correct": 59,
+        "retry_correct": 59,
+        "retried": 18
+      },
+      "face:none": {
+        "count": 60,
+        "baseline_correct": 60,
+        "retry_correct": 60,
+        "retried": 27
+      }
+    }
+  },
+  "seconds": 147.2,
+  "latency": {
+    "frames": 36,
+    "baseline": {
+      "median_ms": 13.883700012229383,
+      "p95_ms": 22.582875011721626
+    },
+    "retry": {
+      "median_ms": 17.208749952260405,
+      "p95_ms": 40.12065002461895
+    }
+  }
+}
